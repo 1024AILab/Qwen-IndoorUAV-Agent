@@ -1,0 +1,3387 @@
+{
+  "per_episode_results": [
+    {
+      "episode_key": "gibson_1/Brevort/traj_-1/instruction_pro.json",
+      "NE": 3.7774734283064766,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16895111976166066,
+      "final_dist": 3.7774734283064766,
+      "final_angle_diff": 0.02834134084795522
+    },
+    {
+      "episode_key": "gibson_1/Brevort/traj_1/instruction_pro.json",
+      "NE": 6.319600528940931,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.032269851299063415,
+      "final_dist": 6.319600528940931,
+      "final_angle_diff": 1.7339071579310827
+    },
+    {
+      "episode_key": "gibson_1/Brevort/traj_2/instruction.json",
+      "NE": 1.2350418478881948,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.4210560664336632,
+      "final_dist": 1.2350418478881948,
+      "final_angle_diff": 0.053380746710443905
+    },
+    {
+      "episode_key": "gibson_1/Brevort/traj_2/instruction_pro.json",
+      "NE": 3.8521378011780025,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07398499767204517,
+      "final_dist": 3.8521378011780025,
+      "final_angle_diff": 1.3776493189815517
+    },
+    {
+      "episode_key": "gibson_1/Brevort/traj_3/instruction.json",
+      "NE": 3.568815863953502,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.27475333138434777,
+      "final_dist": 3.568815863953502,
+      "final_angle_diff": 1.6757381228494692
+    },
+    {
+      "episode_key": "gibson_1/Brevort/traj_3/instruction_pro.json",
+      "NE": 5.1044444102206485,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06153096481966804,
+      "final_dist": 5.1044444102206485,
+      "final_angle_diff": 1.6810433392933817
+    },
+    {
+      "episode_key": "gibson_1/Eagerville/traj_-1/instruction.json",
+      "NE": 5.904355650232812,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12317282582272669,
+      "final_dist": 5.904355650232812,
+      "final_angle_diff": 1.9510457973529463
+    },
+    {
+      "episode_key": "gibson_1/Eagerville/traj_1/instruction.json",
+      "NE": 10.052577261400048,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12181872031656955,
+      "final_dist": 10.052577261400048,
+      "final_angle_diff": 1.2212513795839708
+    },
+    {
+      "episode_key": "gibson_1/Eagerville/traj_1/instruction_pro.json",
+      "NE": 4.52710851709057,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14979446605389643,
+      "final_dist": 4.52710851709057,
+      "final_angle_diff": 0.13350741750603534
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_-1/instruction.json",
+      "NE": 2.769339325411719,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16210284307541262,
+      "final_dist": 2.769339325411719,
+      "final_angle_diff": 0.09371068288167095
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_-1/instruction_pro.json",
+      "NE": 5.436737304699007,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.019460712963345096,
+      "final_dist": 5.436737304699007,
+      "final_angle_diff": 1.0666520379906306
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_-2/instruction.json",
+      "NE": 3.5450691178113765,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.5320526549593181,
+      "final_dist": 3.5450691178113765,
+      "final_angle_diff": 0.05916063739443134
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_-2/instruction_pro.json",
+      "NE": 7.11148330411944,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.29417100882430036,
+      "final_dist": 7.11148330411944,
+      "final_angle_diff": 1.4225997280187195
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_2/instruction.json",
+      "NE": 8.752725802826602,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.19661706213248603,
+      "final_dist": 8.752725802826602,
+      "final_angle_diff": 1.691377907408778
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_2/instruction_pro.json",
+      "NE": 1.8594251298168143,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.5445742371038951,
+      "final_dist": 1.8594251298168143,
+      "final_angle_diff": 0.27907785223506565
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_3/instruction.json",
+      "NE": 2.8127229849144437,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15393573286550286,
+      "final_dist": 2.8127229849144437,
+      "final_angle_diff": 1.261390566565674
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_3/instruction_pro.json",
+      "NE": 2.929260631301104,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16536282931945095,
+      "final_dist": 2.929260631301104,
+      "final_angle_diff": 0.07296951531119067
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_4/instruction.json",
+      "NE": 3.046275488789135,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.20305388956800424,
+      "final_dist": 3.046275488789135,
+      "final_angle_diff": 0.07101204810419759
+    },
+    {
+      "episode_key": "gibson_1/Arkansaw/traj_4/instruction_pro.json",
+      "NE": 4.496063635673585,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10891409732886419,
+      "final_dist": 4.496063635673585,
+      "final_angle_diff": 1.5233064710299917
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_-1/instruction.json",
+      "NE": 6.58749703403612,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03153524612506059,
+      "final_dist": 6.58749703403612,
+      "final_angle_diff": 2.7843214468747326
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_-2/instruction.json",
+      "NE": 10.754302681169621,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11783787926360799,
+      "final_dist": 10.754302681169621,
+      "final_angle_diff": 2.369154003665034
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_-2/instruction_pro.json",
+      "NE": 13.350071784162608,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1088966564839241,
+      "final_dist": 13.350071784162608,
+      "final_angle_diff": 3.0547145291696953
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_-3/instruction.json",
+      "NE": 6.914627949617551,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08277456786621232,
+      "final_dist": 6.914627949617551,
+      "final_angle_diff": 1.7525008011345982
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_-3/instruction_pro.json",
+      "NE": 3.6330983065262,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.17158275999002215,
+      "final_dist": 3.6330983065262,
+      "final_angle_diff": 1.9076376958044885
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_2/instruction.json",
+      "NE": 3.5100024838528983,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06794423504299751,
+      "final_dist": 3.5100024838528983,
+      "final_angle_diff": 1.4621297468655947
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_2/instruction_pro.json",
+      "NE": 4.447235808472306,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1724586205410513,
+      "final_dist": 4.447235808472306,
+      "final_angle_diff": 1.7257650918053802
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_3/instruction.json",
+      "NE": 28.04010309458618,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.013609818962167413,
+      "final_dist": 28.04010309458618,
+      "final_angle_diff": 0.6404500502640715
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_3/instruction_pro.json",
+      "NE": 3.8121046821638487,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2235315365851967,
+      "final_dist": 3.8121046821638487,
+      "final_angle_diff": 0.16836334509396078
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_4/instruction.json",
+      "NE": 5.082634327606382,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.014694795295707747,
+      "final_dist": 5.082634327606382,
+      "final_angle_diff": 2.9565548504315875
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_4/instruction_pro.json",
+      "NE": 3.7927839364302063,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04093383054498612,
+      "final_dist": 3.7927839364302063,
+      "final_angle_diff": 3.1113273543169373
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_5/instruction.json",
+      "NE": 3.4152579117430664,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04846807697972733,
+      "final_dist": 3.4152579117430664,
+      "final_angle_diff": 2.9974132891755176
+    },
+    {
+      "episode_key": "gibson_1/Albertville/traj_5/instruction_pro.json",
+      "NE": 3.8156728051669098,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.044869051255026986,
+      "final_dist": 3.8156728051669098,
+      "final_angle_diff": 1.630924798345837
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-1/instruction.json",
+      "NE": 4.133293197029868,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09617132762076504,
+      "final_dist": 4.133293197029868,
+      "final_angle_diff": 2.786122817485813
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-2/instruction.json",
+      "NE": 4.076730183343367,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1771651494309082,
+      "final_dist": 4.076730183343367,
+      "final_angle_diff": 0.3327486206548824
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-2/instruction_pro.json",
+      "NE": 7.597927092885216,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.17166535624497256,
+      "final_dist": 7.597927092885216,
+      "final_angle_diff": 2.922567075604036
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-3/instruction.json",
+      "NE": 9.14243846071105,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3048702434913112,
+      "final_dist": 9.14243846071105,
+      "final_angle_diff": 1.6251035013489479
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-4/instruction.json",
+      "NE": 3.424816956741554,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.510556193218806,
+      "final_dist": 3.424816956741554,
+      "final_angle_diff": 0.2969639951858669
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_-4/instruction_pro.json",
+      "NE": 10.97374364705409,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.015486329463877558,
+      "final_dist": 10.97374364705409,
+      "final_angle_diff": 3.103038814551004
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_1/instruction.json",
+      "NE": 4.821301471332089,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09505267437992239,
+      "final_dist": 4.821301471332089,
+      "final_angle_diff": 3.0405743665678413
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_2/instruction.json",
+      "NE": 6.18821840043768,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10100393979177978,
+      "final_dist": 6.18821840043768,
+      "final_angle_diff": 0.1964751263874751
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_2/instruction_pro.json",
+      "NE": 5.1902532911001895,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12842553667060663,
+      "final_dist": 5.1902532911001895,
+      "final_angle_diff": 0.4335153367825946
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_3/instruction.json",
+      "NE": 4.270813456388229,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.26160499710761564,
+      "final_dist": 4.270813456388229,
+      "final_angle_diff": 0.13122443289121694
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_3/instruction_pro.json",
+      "NE": 1.8807595341284555,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.4722981598907636,
+      "final_dist": 1.8807595341284555,
+      "final_angle_diff": 0.3157118885131365
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_4/instruction.json",
+      "NE": 7.101895014297753,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.009594280828236407,
+      "final_dist": 7.101895014297753,
+      "final_angle_diff": 1.6312295322770378
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_4/instruction_pro.json",
+      "NE": 4.888898635224916,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11242551679414683,
+      "final_dist": 4.888898635224916,
+      "final_angle_diff": 2.9551542911981925
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_5/instruction.json",
+      "NE": 3.9493630311796237,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12586555382353226,
+      "final_dist": 3.9493630311796237,
+      "final_angle_diff": 0.36847459071510347
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_5/instruction_pro.json",
+      "NE": 4.540873905708948,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1334005652169215,
+      "final_dist": 4.540873905708948,
+      "final_angle_diff": 0.3176099793553169
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_6/instruction.json",
+      "NE": 5.467629375017106,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04970552542970615,
+      "final_dist": 5.467629375017106,
+      "final_angle_diff": 0.43998763798581697
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_6/instruction_pro.json",
+      "NE": 3.0018105288188397,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3839949760455459,
+      "final_dist": 3.0018105288188397,
+      "final_angle_diff": 0.20828859888584317
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_7/instruction.json",
+      "NE": 5.754676245868605,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06359472573310411,
+      "final_dist": 5.754676245868605,
+      "final_angle_diff": 2.469503903559076
+    },
+    {
+      "episode_key": "gibson_1/Micanopy/traj_7/instruction_pro.json",
+      "NE": 2.67603412217516,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14630385206483174,
+      "final_dist": 2.67603412217516,
+      "final_angle_diff": 1.8743524374992333
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_-1/instruction_pro.json",
+      "NE": 15.511073833823938,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07531790960539943,
+      "final_dist": 15.511073833823938,
+      "final_angle_diff": 1.2716166462872545
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_-2/instruction.json",
+      "NE": 20.66483125166921,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.00842450595952216,
+      "final_dist": 20.66483125166921,
+      "final_angle_diff": 0.6945996220849464
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_1/instruction.json",
+      "NE": 0.8539293986121358,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.5904721837393538,
+      "final_dist": 0.8539293986121358,
+      "final_angle_diff": 0.20240821512600293
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_1/instruction_pro.json",
+      "NE": 7.6166712753204795,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06162921208164726,
+      "final_dist": 7.6166712753204795,
+      "final_angle_diff": 2.969910171662033
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_2/instruction.json",
+      "NE": 8.632692029753102,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1123833068157341,
+      "final_dist": 8.632692029753102,
+      "final_angle_diff": 0.8356129326953026
+    },
+    {
+      "episode_key": "gibson_2/Placida/traj_2/instruction_pro.json",
+      "NE": 24.78590876564244,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.010274103135088194,
+      "final_dist": 24.78590876564244,
+      "final_angle_diff": 2.1762628334192717
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-2/instruction.json",
+      "NE": 3.403252082330965,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.061551532439685974,
+      "final_dist": 3.403252082330965,
+      "final_angle_diff": 1.021656767168039
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-3/instruction_pro.json",
+      "NE": 4.513515812301551,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07123424106735746,
+      "final_dist": 4.513515812301551,
+      "final_angle_diff": 0.06128052885185031
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-4/instruction.json",
+      "NE": 1.3386523224091373,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.4964297066973434,
+      "final_dist": 1.3386523224091373,
+      "final_angle_diff": 0.2888639330611724
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-4/instruction_pro.json",
+      "NE": 6.1608534395331835,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3056150726502369,
+      "final_dist": 6.1608534395331835,
+      "final_angle_diff": 1.2117156099722068
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-5/instruction.json",
+      "NE": 15.92234819411615,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.09165766895133957,
+      "final_dist": 15.92234819411615,
+      "final_angle_diff": 0.04326530993357114
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_-5/instruction_pro.json",
+      "NE": 5.366931715329819,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.2642615116043239,
+      "final_dist": 5.366931715329819,
+      "final_angle_diff": 0.2120819559417404
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_10/instruction.json",
+      "NE": 4.217291782317569,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06778724200333036,
+      "final_dist": 4.217291782317569,
+      "final_angle_diff": 0.2722697943478041
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_10/instruction_pro.json",
+      "NE": 2.782194728089453,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.40101500692752734,
+      "final_dist": 2.782194728089453,
+      "final_angle_diff": 0.8860591983930033
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_11/instruction.json",
+      "NE": 3.9242585175194864,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14440110452661523,
+      "final_dist": 3.9242585175194864,
+      "final_angle_diff": 0.3380703903707354
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_11/instruction_pro.json",
+      "NE": 6.661178900865083,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10870749624722695,
+      "final_dist": 6.661178900865083,
+      "final_angle_diff": 1.8933827698379937
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_2/instruction.json",
+      "NE": 5.535873952277243,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12968276657020444,
+      "final_dist": 5.535873952277243,
+      "final_angle_diff": 1.6341785367920774
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_2/instruction_pro.json",
+      "NE": 6.1087937053836034,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.048542693766755594,
+      "final_dist": 6.1087937053836034,
+      "final_angle_diff": 0.08326030946523577
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_4/instruction.json",
+      "NE": 6.464186522816923,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.24101707117878393,
+      "final_dist": 6.464186522816923,
+      "final_angle_diff": 1.4049527572061986
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_4/instruction_pro.json",
+      "NE": 6.007709597842477,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.32084436479685224,
+      "final_dist": 6.007709597842477,
+      "final_angle_diff": 1.6047547158933364
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_5/instruction.json",
+      "NE": 24.105151410559785,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04617690389375605,
+      "final_dist": 24.105151410559785,
+      "final_angle_diff": 0.40014179022139396
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_5/instruction_pro.json",
+      "NE": 9.653684026217515,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.23414181813679316,
+      "final_dist": 9.653684026217515,
+      "final_angle_diff": 3.072409440040017
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_6/instruction.json",
+      "NE": 2.3967150693667487,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09945474578092599,
+      "final_dist": 2.3967150693667487,
+      "final_angle_diff": 2.0116570161181473
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_6/instruction_pro.json",
+      "NE": 5.7564963051158395,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.040432116906542456,
+      "final_dist": 5.7564963051158395,
+      "final_angle_diff": 3.114488242091955
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_7/instruction.json",
+      "NE": 2.8516985755661417,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1300495639312693,
+      "final_dist": 2.8516985755661417,
+      "final_angle_diff": 0.31770850755901175
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_7/instruction_pro.json",
+      "NE": 9.698485790999092,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04902375063353814,
+      "final_dist": 9.698485790999092,
+      "final_angle_diff": 1.6525308099163631
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_8/instruction.json",
+      "NE": 4.91293609592886,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.19674859398827338,
+      "final_dist": 4.91293609592886,
+      "final_angle_diff": 1.5739370954421585
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_8/instruction_pro.json",
+      "NE": 3.515664926206768,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2303192695520473,
+      "final_dist": 3.515664926206768,
+      "final_angle_diff": 0.7839535249992999
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_9/instruction.json",
+      "NE": 5.956477210360765,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.026951650275272472,
+      "final_dist": 5.956477210360765,
+      "final_angle_diff": 1.5260989576250195
+    },
+    {
+      "episode_key": "gibson_2/Scioto/traj_9/instruction_pro.json",
+      "NE": 5.618006750820505,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.028346510807832934,
+      "final_dist": 5.618006750820505,
+      "final_angle_diff": 1.5021674248821055
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_-2/instruction.json",
+      "NE": 14.800648249101632,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01453262789564423,
+      "final_dist": 14.800648249101632,
+      "final_angle_diff": 1.334612212368342
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_-2/instruction_pro.json",
+      "NE": 10.004427548528495,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07358280581956095,
+      "final_dist": 10.004427548528495,
+      "final_angle_diff": 1.4078531651385071
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_-3/instruction.json",
+      "NE": 12.22098152230487,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.027694402514616835,
+      "final_dist": 12.22098152230487,
+      "final_angle_diff": 1.3045907088295605
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_-3/instruction_pro.json",
+      "NE": 9.256764240123537,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.047263551471543715,
+      "final_dist": 9.256764240123537,
+      "final_angle_diff": 1.6298474644316712
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_1/instruction.json",
+      "NE": 12.217646946741382,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0051817953392938225,
+      "final_dist": 12.217646946741382,
+      "final_angle_diff": 2.6103527311004218
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_1/instruction_pro.json",
+      "NE": 10.040158777477993,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.028964279437091817,
+      "final_dist": 10.040158777477993,
+      "final_angle_diff": 2.4094341508826336
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_2/instruction.json",
+      "NE": 14.097758774399871,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.011857338977101131,
+      "final_dist": 14.097758774399871,
+      "final_angle_diff": 3.1408973183263376
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_2/instruction_pro.json",
+      "NE": 14.924225708405585,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.017898212741130997,
+      "final_dist": 14.924225708405585,
+      "final_angle_diff": 0.5256586845655766
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_4/instruction.json",
+      "NE": 8.840327293405398,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12162290649657073,
+      "final_dist": 8.840327293405398,
+      "final_angle_diff": 0.34210303741907744
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_4/instruction_pro.json",
+      "NE": 15.368451625899436,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0269648640542121,
+      "final_dist": 15.368451625899436,
+      "final_angle_diff": 2.931211243185512
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_5/instruction.json",
+      "NE": 6.884275727689051,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06500737151602014,
+      "final_dist": 6.884275727689051,
+      "final_angle_diff": 0.23086233322502392
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_5/instruction_pro.json",
+      "NE": 10.518718307668554,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06083044086714787,
+      "final_dist": 10.518718307668554,
+      "final_angle_diff": 3.0814928840138354
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_6/instruction.json",
+      "NE": 6.773830204379521,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11813912273841436,
+      "final_dist": 6.773830204379521,
+      "final_angle_diff": 0.05170338321121942
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_6/instruction_pro.json",
+      "NE": 11.498329104724057,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.030342176887871525,
+      "final_dist": 11.498329104724057,
+      "final_angle_diff": 1.4271064799570317
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_7/instruction.json",
+      "NE": 9.687357580656576,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11142873888571664,
+      "final_dist": 9.687357580656576,
+      "final_angle_diff": 1.6223172485467252
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_7/instruction_pro.json",
+      "NE": 7.416234347965078,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16655521726693417,
+      "final_dist": 7.416234347965078,
+      "final_angle_diff": 1.5633219430794565
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_8/instruction.json",
+      "NE": 2.294762043528212,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4825058538575936,
+      "final_dist": 2.294762043528212,
+      "final_angle_diff": 0.5404077917453782
+    },
+    {
+      "episode_key": "gibson_2/Sanctuary/traj_8/instruction_pro.json",
+      "NE": 11.036388620738165,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01859138854318878,
+      "final_dist": 11.036388620738165,
+      "final_angle_diff": 0.5289572948959265
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_-1/instruction.json",
+      "NE": 5.5457817952401625,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.36272129146850896,
+      "final_dist": 5.5457817952401625,
+      "final_angle_diff": 1.8604272672166735
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_-1/instruction_pro.json",
+      "NE": 5.985780104751725,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12022806590214767,
+      "final_dist": 5.985780104751725,
+      "final_angle_diff": 1.7688705605785462
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_-2/instruction_pro.json",
+      "NE": 10.187784765467908,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14121278246298788,
+      "final_dist": 10.187784765467908,
+      "final_angle_diff": 2.6124018929492614
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_1/instruction.json",
+      "NE": 26.133696752296782,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01205147358975114,
+      "final_dist": 26.133696752296782,
+      "final_angle_diff": 2.0045213187919018
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_1/instruction_pro.json",
+      "NE": 15.067901705539013,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0374630657709397,
+      "final_dist": 15.067901705539013,
+      "final_angle_diff": 1.773387365889337
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_2/instruction.json",
+      "NE": 3.1228365206474624,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.35147301377223333,
+      "final_dist": 3.1228365206474624,
+      "final_angle_diff": 0.13596395006531603
+    },
+    {
+      "episode_key": "gibson_2/Rancocas/traj_2/instruction_pro.json",
+      "NE": 6.949626820277034,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3694992950575434,
+      "final_dist": 6.949626820277034,
+      "final_angle_diff": 1.6419112314414737
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_-1/instruction_pro.json",
+      "NE": 4.610097003772561,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04622155871600744,
+      "final_dist": 4.610097003772561,
+      "final_angle_diff": 3.137907911787252
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_-2/instruction_pro.json",
+      "NE": 12.659134014569155,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.026048609687071313,
+      "final_dist": 12.659134014569155,
+      "final_angle_diff": 1.3529561247435598
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_-3/instruction.json",
+      "NE": 10.607866989850383,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3332552284049257,
+      "final_dist": 10.607866989850383,
+      "final_angle_diff": 1.3829581839988059
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_2/instruction.json",
+      "NE": 16.686184916055172,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07897333676841163,
+      "final_dist": 16.686184916055172,
+      "final_angle_diff": 0.9707640474370884
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_2/instruction_pro.json",
+      "NE": 7.330944816707896,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14723317001994013,
+      "final_dist": 7.330944816707896,
+      "final_angle_diff": 2.7790740573532187
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_3/instruction_pro.json",
+      "NE": 7.65655279535409,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.21081425915924457,
+      "final_dist": 7.65655279535409,
+      "final_angle_diff": 1.5945621664723442
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_4/instruction.json",
+      "NE": 4.906150830660153,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12050963024727485,
+      "final_dist": 4.906150830660153,
+      "final_angle_diff": 0.019198845152906152
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_4/instruction_pro.json",
+      "NE": 4.369920389353863,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.09613893579151675,
+      "final_dist": 4.369920389353863,
+      "final_angle_diff": 0.09580709080895389
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_5/instruction.json",
+      "NE": 4.1636395957535335,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12046414777145537,
+      "final_dist": 4.1636395957535335,
+      "final_angle_diff": 0.31560339273734606
+    },
+    {
+      "episode_key": "hm3d_13/AENiMBDjVFb/traj_5/instruction_pro.json",
+      "NE": 3.335581686210214,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2623414006600478,
+      "final_dist": 3.335581686210214,
+      "final_angle_diff": 0.31818734127158343
+    },
+    {
+      "episode_key": "hm3d_13/UfhK7KNBg5u/traj_-1/instruction.json",
+      "NE": 8.523818816280135,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04237720460462792,
+      "final_dist": 8.523818816280135,
+      "final_angle_diff": 3.1003664000024505
+    },
+    {
+      "episode_key": "hm3d_13/UfhK7KNBg5u/traj_-1/instruction_pro.json",
+      "NE": 3.2284555180786505,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15140932303337187,
+      "final_dist": 3.2284555180786505,
+      "final_angle_diff": 0.45670672994383366
+    },
+    {
+      "episode_key": "hm3d_13/UfhK7KNBg5u/traj_-2/instruction.json",
+      "NE": 8.04354210685678,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.022778239146736174,
+      "final_dist": 8.04354210685678,
+      "final_angle_diff": 1.4947893634555047
+    },
+    {
+      "episode_key": "hm3d_13/UfhK7KNBg5u/traj_-2/instruction_pro.json",
+      "NE": 12.441057131035608,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.025192135854089064,
+      "final_dist": 12.441057131035608,
+      "final_angle_diff": 1.4079940916335834
+    },
+    {
+      "episode_key": "hm3d_13/UfhK7KNBg5u/traj_2/instruction_pro.json",
+      "NE": 2.0943155483085576,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1260416000586837,
+      "final_dist": 2.0943155483085576,
+      "final_angle_diff": 1.1493762928683333
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_-1/instruction.json",
+      "NE": 8.437267729570458,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05811762309005464,
+      "final_dist": 8.437267729570458,
+      "final_angle_diff": 0.4464159110569099
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_-1/instruction_pro.json",
+      "NE": 6.163783169255182,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08258248874131405,
+      "final_dist": 6.163783169255182,
+      "final_angle_diff": 0.2366287770748361
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_-3/instruction.json",
+      "NE": 2.590723879283471,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.27731021259983857,
+      "final_dist": 2.590723879283471,
+      "final_angle_diff": 1.893047327665209
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_-3/instruction_pro.json",
+      "NE": 8.931451696878062,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.024437409570536087,
+      "final_dist": 8.931451696878062,
+      "final_angle_diff": 3.081357762432427
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_3/instruction.json",
+      "NE": 10.147717602482256,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06223689295853454,
+      "final_dist": 10.147717602482256,
+      "final_angle_diff": 1.7654444248736252
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_4/instruction.json",
+      "NE": 4.544957475840748,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2071465722978652,
+      "final_dist": 4.544957475840748,
+      "final_angle_diff": 3.062258029112889
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_4/instruction_pro.json",
+      "NE": 6.254148660789386,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2195711145785583,
+      "final_dist": 6.254148660789386,
+      "final_angle_diff": 1.087806481465873
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_5/instruction.json",
+      "NE": 4.094109092943984,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.17582168647740573,
+      "final_dist": 4.094109092943984,
+      "final_angle_diff": 1.6896629925627855
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_5/instruction_pro.json",
+      "NE": 4.087996967466805,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07906338826540443,
+      "final_dist": 4.087996967466805,
+      "final_angle_diff": 2.7600443610119942
+    },
+    {
+      "episode_key": "hm3d_13/RiwBKy2YdQ7/traj_6/instruction.json",
+      "NE": 4.097761851530709,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15310369309910857,
+      "final_dist": 4.097761851530709,
+      "final_angle_diff": 1.6302811394284045
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_1/instruction_pro.json",
+      "NE": 14.01220116345832,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.02934262237487654,
+      "final_dist": 14.01220116345832,
+      "final_angle_diff": 1.1512440862897653
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_3/instruction.json",
+      "NE": 5.813173246550445,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2015785101660462,
+      "final_dist": 5.813173246550445,
+      "final_angle_diff": 0.13314490125400802
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_3/instruction_pro.json",
+      "NE": 7.464019011536879,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.27580263792132154,
+      "final_dist": 7.464019011536879,
+      "final_angle_diff": 3.060964435444607
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_4/instruction_pro.json",
+      "NE": 11.034600264573449,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.007346503419892059,
+      "final_dist": 11.034600264573449,
+      "final_angle_diff": 1.0095647905802867
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_5/instruction.json",
+      "NE": 15.299116848748001,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.010932074236177442,
+      "final_dist": 15.299116848748001,
+      "final_angle_diff": 0.0721244685267608
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_6/instruction.json",
+      "NE": 10.031476654496137,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05007235267812605,
+      "final_dist": 10.031476654496137,
+      "final_angle_diff": 1.7523302729913512
+    },
+    {
+      "episode_key": "hm3d_13/dDyovSFuViJ/traj_6/instruction_pro.json",
+      "NE": 10.146839821373211,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1445564907469714,
+      "final_dist": 10.146839821373211,
+      "final_angle_diff": 1.2591567681283093
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_-2/instruction.json",
+      "NE": 14.437019871748427,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.025872627063125823,
+      "final_dist": 14.437019871748427,
+      "final_angle_diff": 1.3249164446409543
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_-2/instruction_pro.json",
+      "NE": 14.748868753534996,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.02475863161568059,
+      "final_dist": 14.748868753534996,
+      "final_angle_diff": 1.2500977559680306
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_2/instruction.json",
+      "NE": 9.576249469356293,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04373684250199393,
+      "final_dist": 9.576249469356293,
+      "final_angle_diff": 2.9994825676502797
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_2/instruction_pro.json",
+      "NE": 9.192015538088578,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01425404321342618,
+      "final_dist": 9.192015538088578,
+      "final_angle_diff": 0.06941328558529358
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_3/instruction.json",
+      "NE": 8.954799231828076,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.13674668573172674,
+      "final_dist": 8.954799231828076,
+      "final_angle_diff": 2.70132009281281
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_3/instruction_pro.json",
+      "NE": 5.829370544491245,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1560605972607938,
+      "final_dist": 5.829370544491245,
+      "final_angle_diff": 1.4671879008989084
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_4/instruction.json",
+      "NE": 14.189720383079074,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1482674135373504,
+      "final_dist": 14.189720383079074,
+      "final_angle_diff": 1.6951785963457668
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_4/instruction_pro.json",
+      "NE": 11.758088565006208,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3758552643667546,
+      "final_dist": 11.758088565006208,
+      "final_angle_diff": 2.792602678353785
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_5/instruction.json",
+      "NE": 2.8053816608184183,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.14166671240065776,
+      "final_dist": 2.8053816608184183,
+      "final_angle_diff": 2.082420956708492
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_5/instruction_pro.json",
+      "NE": 6.584442830633611,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03044909336683419,
+      "final_dist": 6.584442830633611,
+      "final_angle_diff": 1.5225342239665027
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_6/instruction.json",
+      "NE": 6.452005534547966,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08397658061891329,
+      "final_dist": 6.452005534547966,
+      "final_angle_diff": 3.102494480092391
+    },
+    {
+      "episode_key": "hm3d_13/4RuxhXRmb3V/traj_6/instruction_pro.json",
+      "NE": 12.190948016461983,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03598753342184351,
+      "final_dist": 12.190948016461983,
+      "final_angle_diff": 3.049843150523939
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_-2/instruction.json",
+      "NE": 4.46283645695315,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.053129641409395384,
+      "final_dist": 4.46283645695315,
+      "final_angle_diff": 1.6916184524864804
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_-2/instruction_pro.json",
+      "NE": 6.923863341323811,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12827550674120164,
+      "final_dist": 6.923863341323811,
+      "final_angle_diff": 0.2817193595227443
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_-3/instruction_pro.json",
+      "NE": 3.9535097737801785,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.035362969380004536,
+      "final_dist": 3.9535097737801785,
+      "final_angle_diff": 0.024253187273983987
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_1/instruction_pro.json",
+      "NE": 15.178220134853266,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.002526706418011289,
+      "final_dist": 15.178220134853266,
+      "final_angle_diff": 0.9399080997521758
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_3/instruction.json",
+      "NE": 6.343972909101396,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.034061287680750146,
+      "final_dist": 6.343972909101396,
+      "final_angle_diff": 1.5251178683023712
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_4/instruction.json",
+      "NE": 1.0974012579368626,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.6140346820971478,
+      "final_dist": 1.0974012579368626,
+      "final_angle_diff": 0.4049824929246544
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_4/instruction_pro.json",
+      "NE": 4.193051865822029,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3612631306279966,
+      "final_dist": 4.193051865822029,
+      "final_angle_diff": 0.028454902675515648
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_5/instruction.json",
+      "NE": 5.633839646136241,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03451921011249358,
+      "final_dist": 5.633839646136241,
+      "final_angle_diff": 3.0145768642953508
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_5/instruction_pro.json",
+      "NE": 6.18193845683259,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06548980315578876,
+      "final_dist": 6.18193845683259,
+      "final_angle_diff": 1.5458911572645553
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_6/instruction.json",
+      "NE": 7.605256000863567,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06245816606324464,
+      "final_dist": 7.605256000863567,
+      "final_angle_diff": 1.4266103391119147
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_6/instruction_pro.json",
+      "NE": 3.886806825335308,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15517545786336173,
+      "final_dist": 3.886806825335308,
+      "final_angle_diff": 0.17424666531556188
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_7/instruction.json",
+      "NE": 10.396986559210603,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03983037838864571,
+      "final_dist": 10.396986559210603,
+      "final_angle_diff": 1.265760563212111
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_7/instruction_pro.json",
+      "NE": 1.0518128638408932,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.2564208907966498,
+      "final_dist": 1.0518128638408932,
+      "final_angle_diff": 1.465912383105425
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_8/instruction.json",
+      "NE": 4.077804147449859,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1126810485694802,
+      "final_dist": 4.077804147449859,
+      "final_angle_diff": 2.1824586745109853
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_8/instruction_pro.json",
+      "NE": 7.690829018373256,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15938244255091166,
+      "final_dist": 7.690829018373256,
+      "final_angle_diff": 1.9110551415195265
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_9/instruction.json",
+      "NE": 2.2487880528400064,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.27065574833783806,
+      "final_dist": 2.2487880528400064,
+      "final_angle_diff": 0.1285633387139642
+    },
+    {
+      "episode_key": "hm3d_13/PXAfUkZGMdU/traj_9/instruction_pro.json",
+      "NE": 3.3163694447821097,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2778183365981173,
+      "final_dist": 3.3163694447821097,
+      "final_angle_diff": 2.091801839874697
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_-1/instruction_pro.json",
+      "NE": 4.598243030561294,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.021332464345398,
+      "final_dist": 4.598243030561294,
+      "final_angle_diff": 2.8085649474544017
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_-2/instruction_pro.json",
+      "NE": 4.455017227703659,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3295483905234224,
+      "final_dist": 4.455017227703659,
+      "final_angle_diff": 0.2250616166648749
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_4/instruction.json",
+      "NE": 8.408342035039766,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.10274062972561435,
+      "final_dist": 8.408342035039766,
+      "final_angle_diff": 2.3341440045861246
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_4/instruction_pro.json",
+      "NE": 2.4231627579203736,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.18292415804239415,
+      "final_dist": 2.4231627579203736,
+      "final_angle_diff": -0.04095991689537826
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_5/instruction.json",
+      "NE": 5.942127455957519,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05838497305336456,
+      "final_dist": 5.942127455957519,
+      "final_angle_diff": 1.6823128932641218
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_5/instruction_pro.json",
+      "NE": 7.0336371787949465,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11456026273272805,
+      "final_dist": 7.0336371787949465,
+      "final_angle_diff": 2.9591398573337266
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_6/instruction.json",
+      "NE": 12.052163074471183,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2038448092449113,
+      "final_dist": 12.052163074471183,
+      "final_angle_diff": 1.624428895971258
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_6/instruction_pro.json",
+      "NE": 13.560758456266678,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08018567192219939,
+      "final_dist": 13.560758456266678,
+      "final_angle_diff": 2.2725055671627494
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_7/instruction.json",
+      "NE": 2.397364167041891,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2869128884524127,
+      "final_dist": 2.397364167041891,
+      "final_angle_diff": 0.5379122390616509
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_7/instruction_pro.json",
+      "NE": 7.803956741018877,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08629365736460316,
+      "final_dist": 7.803956741018877,
+      "final_angle_diff": 0.9048604362795594
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_8/instruction.json",
+      "NE": 10.084402400426924,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.21928144701119345,
+      "final_dist": 10.084402400426924,
+      "final_angle_diff": 2.944030409550969
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_8/instruction_pro.json",
+      "NE": 3.4929197455238783,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.18239097879204808,
+      "final_dist": 3.4929197455238783,
+      "final_angle_diff": 0.030847080240033575
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_9/instruction.json",
+      "NE": 12.584261104110194,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01677111057602209,
+      "final_dist": 12.584261104110194,
+      "final_angle_diff": 2.4749146719031447
+    },
+    {
+      "episode_key": "hm3d_13/v3tsKAPVLJS/traj_9/instruction_pro.json",
+      "NE": 3.70317646466431,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.18054354111260684,
+      "final_dist": 3.70317646466431,
+      "final_angle_diff": 0.2187682747127324
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_-1/instruction.json",
+      "NE": 6.45071136539376,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.016164905698667513,
+      "final_dist": 6.45071136539376,
+      "final_angle_diff": 0.040586415546818966
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_-1/instruction_pro.json",
+      "NE": 6.582355563664375,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03749723003166977,
+      "final_dist": 6.582355563664375,
+      "final_angle_diff": 1.3208842679372967
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_4/instruction.json",
+      "NE": 11.621823541567904,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10499011428868088,
+      "final_dist": 11.621823541567904,
+      "final_angle_diff": 1.7557668959483286
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_4/instruction_pro.json",
+      "NE": 11.492053054013711,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11382249526243733,
+      "final_dist": 11.492053054013711,
+      "final_angle_diff": 1.1714239495247678
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_5/instruction.json",
+      "NE": 10.525103781529333,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2492401177621289,
+      "final_dist": 10.525103781529333,
+      "final_angle_diff": 3.0401131944346567
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_5/instruction_pro.json",
+      "NE": 6.498821842222854,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.24709498821546313,
+      "final_dist": 6.498821842222854,
+      "final_angle_diff": 1.2639765970052848
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_6/instruction.json",
+      "NE": 1.6033018901749294,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.38501229047460617,
+      "final_dist": 1.6033018901749294,
+      "final_angle_diff": 0.0442652277258202
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_6/instruction_pro.json",
+      "NE": 6.65043071014207,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.044518086218951376,
+      "final_dist": 6.65043071014207,
+      "final_angle_diff": 1.1736990975693584
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_7/instruction.json",
+      "NE": 1.9620836060217444,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.43034092994457845,
+      "final_dist": 1.9620836060217444,
+      "final_angle_diff": 1.4152850897377003
+    },
+    {
+      "episode_key": "hm3d_13/T22dejNjHK7/traj_7/instruction_pro.json",
+      "NE": 8.354161213158655,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.023357168500529126,
+      "final_dist": 8.354161213158655,
+      "final_angle_diff": 1.4915183309857003
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_-1/instruction_pro.json",
+      "NE": 8.221404109903458,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05285266243835114,
+      "final_dist": 8.221404109903458,
+      "final_angle_diff": 1.4877595310814904
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_-2/instruction.json",
+      "NE": 5.592986188734554,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09224465663658471,
+      "final_dist": 5.592986188734554,
+      "final_angle_diff": 2.884570299073199
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_2/instruction.json",
+      "NE": 7.525640274531956,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1312986362710465,
+      "final_dist": 7.525640274531956,
+      "final_angle_diff": 1.142784210744351
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_3/instruction.json",
+      "NE": 4.42647188535771,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09146649940546805,
+      "final_dist": 4.42647188535771,
+      "final_angle_diff": 1.7935749900652613
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_4/instruction.json",
+      "NE": 1.7692838732277294,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.2649519484918446,
+      "final_dist": 1.7692838732277294,
+      "final_angle_diff": 0.12412145821835585
+    },
+    {
+      "episode_key": "hm3d_13/W16Bm4ysK8v/traj_4/instruction_pro.json",
+      "NE": 6.588428062862197,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.244745729889943,
+      "final_dist": 6.588428062862197,
+      "final_angle_diff": 0.34895991462435383
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_-1/instruction.json",
+      "NE": 8.002413009406606,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2845021110751637,
+      "final_dist": 8.002413009406606,
+      "final_angle_diff": 0.22871765449741344
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_-3/instruction_pro.json",
+      "NE": 5.747979630186906,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04356089918568951,
+      "final_dist": 5.747979630186906,
+      "final_angle_diff": 2.566062171886638
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_1/instruction.json",
+      "NE": 9.290920880795273,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06286909809117075,
+      "final_dist": 9.290920880795273,
+      "final_angle_diff": 3.1221754114632616
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_2/instruction.json",
+      "NE": 8.27625333927922,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.12048003847824304,
+      "final_dist": 8.27625333927922,
+      "final_angle_diff": 0.12802467196163114
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_3/instruction.json",
+      "NE": 2.4553273004023004,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.051090759773843426,
+      "final_dist": 2.4553273004023004,
+      "final_angle_diff": 1.4998891380220423
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_4/instruction.json",
+      "NE": 1.301075211537822,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.4768193477299729,
+      "final_dist": 1.301075211537822,
+      "final_angle_diff": 1.4772210403192472
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_5/instruction.json",
+      "NE": 2.5421415901962807,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08120310915906162,
+      "final_dist": 2.5421415901962807,
+      "final_angle_diff": 2.1428444855249427
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_5/instruction_pro.json",
+      "NE": 2.962154661197135,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.30209736414790994,
+      "final_dist": 2.962154661197135,
+      "final_angle_diff": 1.805724829817985
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_6/instruction.json",
+      "NE": 3.1640158863950343,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16348307597898357,
+      "final_dist": 3.1640158863950343,
+      "final_angle_diff": 0.34104459000934817
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_6/instruction_pro.json",
+      "NE": 3.6260808770402826,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.30417198376899895,
+      "final_dist": 3.6260808770402826,
+      "final_angle_diff": 0.3411144449283592
+    },
+    {
+      "episode_key": "hm3d_14/4L4peQsMgfR/traj_7/instruction.json",
+      "NE": 2.3976306972091357,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08449937110529222,
+      "final_dist": 2.3976306972091357,
+      "final_angle_diff": 1.1096714717497203
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_-1/instruction.json",
+      "NE": 10.392956122927892,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.257728816790109,
+      "final_dist": 10.392956122927892,
+      "final_angle_diff": 1.0943745250676389
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_-2/instruction.json",
+      "NE": 3.3960603948118475,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.42841930972089315,
+      "final_dist": 3.3960603948118475,
+      "final_angle_diff": 1.7616659068341163
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_-2/instruction_pro.json",
+      "NE": 3.9245636307509457,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.13018506044831377,
+      "final_dist": 3.9245636307509457,
+      "final_angle_diff": 2.629028918972173
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_1/instruction_pro.json",
+      "NE": 4.633600163144589,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.39184555452135295,
+      "final_dist": 4.633600163144589,
+      "final_angle_diff": 1.5586109831335868
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_3/instruction.json",
+      "NE": 6.943750963020147,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07933558851834223,
+      "final_dist": 6.943750963020147,
+      "final_angle_diff": 0.5688316428573494
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_4/instruction.json",
+      "NE": 5.343681598561848,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0533356112457104,
+      "final_dist": 5.343681598561848,
+      "final_angle_diff": 2.9299914039296784
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_4/instruction_pro.json",
+      "NE": 0.269686271826582,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.2785202312262687,
+      "final_dist": 0.269686271826582,
+      "final_angle_diff": 0.04276614951195579
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_5/instruction.json",
+      "NE": 9.808118776398684,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.02570706067293886,
+      "final_dist": 9.808118776398684,
+      "final_angle_diff": 2.974212251007396
+    },
+    {
+      "episode_key": "hm3d_14/DsEJeNPcZtE/traj_5/instruction_pro.json",
+      "NE": 3.3579401303354794,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.15010750830766584,
+      "final_dist": 3.3579401303354794,
+      "final_angle_diff": 0.12118238425459449
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_-1/instruction.json",
+      "NE": 7.5057672353463065,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.013377720914680409,
+      "final_dist": 7.5057672353463065,
+      "final_angle_diff": 3.113400215446341
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_-1/instruction_pro.json",
+      "NE": 7.114194149468602,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.010554729411298498,
+      "final_dist": 7.114194149468602,
+      "final_angle_diff": 1.853632635380663
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_-3/instruction.json",
+      "NE": 11.662744203865774,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.056599729757726314,
+      "final_dist": 11.662744203865774,
+      "final_angle_diff": 1.5857519748890119
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_1/instruction.json",
+      "NE": 4.680975584374253,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.051640275229121804,
+      "final_dist": 4.680975584374253,
+      "final_angle_diff": 1.2347629594764147
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_4/instruction.json",
+      "NE": 0.5041267004163222,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.6532242096850401,
+      "final_dist": 0.5041267004163222,
+      "final_angle_diff": 0.08013907221963512
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_4/instruction_pro.json",
+      "NE": 3.043065030697576,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3211908800718445,
+      "final_dist": 3.043065030697576,
+      "final_angle_diff": 1.1080385061761044
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_5/instruction_pro.json",
+      "NE": 6.76982322266248,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08924276470454663,
+      "final_dist": 6.76982322266248,
+      "final_angle_diff": 1.470235739652927
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_6/instruction.json",
+      "NE": 4.809391158351627,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0526977250924911,
+      "final_dist": 4.809391158351627,
+      "final_angle_diff": 0.0936042591895645
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_6/instruction_pro.json",
+      "NE": 4.42144253149053,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.039070212554077895,
+      "final_dist": 4.42144253149053,
+      "final_angle_diff": 1.2104233690471715
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_7/instruction.json",
+      "NE": 9.921045201466372,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1481232336552345,
+      "final_dist": 9.921045201466372,
+      "final_angle_diff": 1.7364936880996709
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_7/instruction_pro.json",
+      "NE": 6.397343995885879,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.24478185471939612,
+      "final_dist": 6.397343995885879,
+      "final_angle_diff": 0.001625285811205579
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_8/instruction.json",
+      "NE": 3.624051487548088,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14207563914311291,
+      "final_dist": 3.624051487548088,
+      "final_angle_diff": 1.3632573905812126
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_8/instruction_pro.json",
+      "NE": 4.4269851437690635,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09135549246207156,
+      "final_dist": 4.4269851437690635,
+      "final_angle_diff": 0.943293272215072
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_9/instruction.json",
+      "NE": 5.2460660108014805,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06578694115537226,
+      "final_dist": 5.2460660108014805,
+      "final_angle_diff": 0.31162246726033915
+    },
+    {
+      "episode_key": "hm3d_14/5K2dTSVihN7/traj_9/instruction_pro.json",
+      "NE": 6.414301298599472,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08616095988821394,
+      "final_dist": 6.414301298599472,
+      "final_angle_diff": 2.48829746765212
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_-1/instruction.json",
+      "NE": 6.853540757972538,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4095448587726722,
+      "final_dist": 6.853540757972538,
+      "final_angle_diff": 1.7207441153849774
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_-1/instruction_pro.json",
+      "NE": 4.76521516600569,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.04319839042187426,
+      "final_dist": 4.76521516600569,
+      "final_angle_diff": 1.2155892743890506
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_-2/instruction.json",
+      "NE": 4.601980580067993,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05124981253433112,
+      "final_dist": 4.601980580067993,
+      "final_angle_diff": 2.4228468604687374
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_-3/instruction.json",
+      "NE": 5.126454866907885,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.18202187324970767,
+      "final_dist": 5.126454866907885,
+      "final_angle_diff": 3.1194295414060806
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_2/instruction.json",
+      "NE": 2.1323304200193256,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.0733946191266635,
+      "final_dist": 2.1323304200193256,
+      "final_angle_diff": 1.7074493755309077
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_4/instruction.json",
+      "NE": 6.944578354548234,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10541188696725134,
+      "final_dist": 6.944578354548234,
+      "final_angle_diff": 1.4692762094288883
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_5/instruction.json",
+      "NE": 2.2998266597064214,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07248249872008099,
+      "final_dist": 2.2998266597064214,
+      "final_angle_diff": 1.7793387566158874
+    },
+    {
+      "episode_key": "hm3d_14/SgkmkWjjmDJ/traj_5/instruction_pro.json",
+      "NE": 8.188427512264616,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.024559348581508822,
+      "final_dist": 8.188427512264616,
+      "final_angle_diff": 1.675258975011495
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_-2/instruction_pro.json",
+      "NE": 5.055528786098475,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.18248471085439158,
+      "final_dist": 5.055528786098475,
+      "final_angle_diff": 1.6795568258276496
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_1/instruction.json",
+      "NE": 11.791427101574858,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.031703425609912746,
+      "final_dist": 11.791427101574858,
+      "final_angle_diff": 3.083981737630383
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_1/instruction_pro.json",
+      "NE": 12.386388037955584,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.00894408751668351,
+      "final_dist": 12.386388037955584,
+      "final_angle_diff": 1.5978327466906637
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_2/instruction.json",
+      "NE": 7.24241381592699,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.30945869430734985,
+      "final_dist": 7.24241381592699,
+      "final_angle_diff": 1.5095879303901112
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_3/instruction_pro.json",
+      "NE": 2.9353515495241678,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.13825362628686827,
+      "final_dist": 2.9353515495241678,
+      "final_angle_diff": 0.6590145030497556
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_4/instruction.json",
+      "NE": 3.316079287980182,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.1530255281241819,
+      "final_dist": 3.316079287980182,
+      "final_angle_diff": 0.9388945148768606
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_4/instruction_pro.json",
+      "NE": 3.7697992160268585,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.131175913816378,
+      "final_dist": 3.7697992160268585,
+      "final_angle_diff": 0.17868390211369434
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_5/instruction.json",
+      "NE": 1.2571650911024876,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.5489182444222991,
+      "final_dist": 1.2571650911024876,
+      "final_angle_diff": 0.11833835427884765
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_5/instruction_pro.json",
+      "NE": 3.4455984163467135,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05723750355659477,
+      "final_dist": 3.4455984163467135,
+      "final_angle_diff": 0.2049665587320657
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_6/instruction.json",
+      "NE": 4.201614086293725,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.27085916168688356,
+      "final_dist": 4.201614086293725,
+      "final_angle_diff": 1.31008428726705
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_6/instruction_pro.json",
+      "NE": 2.46218219608591,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3195932000020085,
+      "final_dist": 2.46218219608591,
+      "final_angle_diff": 2.0275420701900773
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_7/instruction.json",
+      "NE": 3.508801834458055,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.24130031329381593,
+      "final_dist": 3.508801834458055,
+      "final_angle_diff": 1.5690832958159895
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_7/instruction_pro.json",
+      "NE": 4.188817189043261,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1056360141753174,
+      "final_dist": 4.188817189043261,
+      "final_angle_diff": 1.681099262828896
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_8/instruction.json",
+      "NE": 3.591279489182191,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1302495955244273,
+      "final_dist": 3.591279489182191,
+      "final_angle_diff": 0.10669347897967629
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_8/instruction_pro.json",
+      "NE": 10.377747697668989,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06964354263423873,
+      "final_dist": 10.377747697668989,
+      "final_angle_diff": 1.1710370180549874
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_9/instruction.json",
+      "NE": 2.948306574873513,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.16510028217603054,
+      "final_dist": 2.948306574873513,
+      "final_angle_diff": 1.4485083359468351
+    },
+    {
+      "episode_key": "hm3d_14/7GvCP12M9fi/traj_9/instruction_pro.json",
+      "NE": 1.9958554225342129,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.25397620266097265,
+      "final_dist": 1.9958554225342129,
+      "final_angle_diff": 0.20297620766870295
+    },
+    {
+      "episode_key": "hm3d_16/bpqKLXHnxei/traj_-1/instruction.json",
+      "NE": 5.629363916983646,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.46539255442267996,
+      "final_dist": 5.629363916983646,
+      "final_angle_diff": 0.8012318008978321
+    },
+    {
+      "episode_key": "hm3d_16/bpqKLXHnxei/traj_-1/instruction_pro.json",
+      "NE": 8.063730170574027,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08069408905525169,
+      "final_dist": 8.063730170574027,
+      "final_angle_diff": 0.768018037445966
+    },
+    {
+      "episode_key": "hm3d_16/bpqKLXHnxei/traj_1/instruction.json",
+      "NE": 14.387868216979845,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.01014789237386731,
+      "final_dist": 14.387868216979845,
+      "final_angle_diff": 1.6006106807100542
+    },
+    {
+      "episode_key": "hm3d_16/bpqKLXHnxei/traj_1/instruction_pro.json",
+      "NE": 12.066628274984776,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.005120149737337208,
+      "final_dist": 12.066628274984776,
+      "final_angle_diff": 0.21946091247476068
+    },
+    {
+      "episode_key": "hm3d_16/bpqKLXHnxei/traj_2/instruction.json",
+      "NE": 3.3010502115542666,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.23751583323791733,
+      "final_dist": 3.3010502115542666,
+      "final_angle_diff": 0.1292533666527973
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_-1/instruction.json",
+      "NE": 8.827607962711356,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.060248977103029795,
+      "final_dist": 8.827607962711356,
+      "final_angle_diff": 1.7027790789924597
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_-1/instruction_pro.json",
+      "NE": 2.9694771994883733,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.33473532127933053,
+      "final_dist": 2.9694771994883733,
+      "final_angle_diff": 1.4241604193685258
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_-2/instruction.json",
+      "NE": 5.024328916906352,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.20368292244754393,
+      "final_dist": 5.024328916906352,
+      "final_angle_diff": 1.6216234442146638
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_-2/instruction_pro.json",
+      "NE": 5.061537414445094,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09934808754404946,
+      "final_dist": 5.061537414445094,
+      "final_angle_diff": 0.7369057254693547
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_1/instruction.json",
+      "NE": 3.003832110389302,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.5597022261066793,
+      "final_dist": 3.003832110389302,
+      "final_angle_diff": 1.5429677035870757
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_1/instruction_pro.json",
+      "NE": 22.940666906937178,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0077421763398334426,
+      "final_dist": 22.940666906937178,
+      "final_angle_diff": 1.4668534868117553
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_2/instruction.json",
+      "NE": 5.529397867891848,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07582283522354914,
+      "final_dist": 5.529397867891848,
+      "final_angle_diff": 1.9241851717866267
+    },
+    {
+      "episode_key": "hm3d_16/8QtyGUUtacf/traj_2/instruction_pro.json",
+      "NE": 2.478302930009394,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.24930035658532082,
+      "final_dist": 2.478302930009394,
+      "final_angle_diff": 1.8164707740326451
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_-1/instruction.json",
+      "NE": 26.435066017493448,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.017047633789314114,
+      "final_dist": 26.435066017493448,
+      "final_angle_diff": 2.971251131220667
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_-2/instruction_pro.json",
+      "NE": 10.821627877828613,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0296248230947834,
+      "final_dist": 10.821627877828613,
+      "final_angle_diff": 2.81842466534834
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_-3/instruction.json",
+      "NE": 2.5937107892210074,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.13280375913752998,
+      "final_dist": 2.5937107892210074,
+      "final_angle_diff": 0.31680873500298734
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_-3/instruction_pro.json",
+      "NE": 7.1405054231107545,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03781380645114318,
+      "final_dist": 7.1405054231107545,
+      "final_angle_diff": 0.6673093183790169
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_-4/instruction.json",
+      "NE": 4.830676888882142,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.18393830010775244,
+      "final_dist": 4.830676888882142,
+      "final_angle_diff": 0.14128951864753292
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_2/instruction_pro.json",
+      "NE": 9.993881942152939,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.022982790870240834,
+      "final_dist": 9.993881942152939,
+      "final_angle_diff": 1.8073359983578592
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_3/instruction.json",
+      "NE": 13.673454508584435,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08340977410596544,
+      "final_dist": 13.673454508584435,
+      "final_angle_diff": 0.09351213094635158
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_3/instruction_pro.json",
+      "NE": 11.127850801352471,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.20451281062824989,
+      "final_dist": 11.127850801352471,
+      "final_angle_diff": 2.669373510298305
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_4/instruction_pro.json",
+      "NE": 10.763085185542177,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06561547875836746,
+      "final_dist": 10.763085185542177,
+      "final_angle_diff": 1.4544445616524078
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_5/instruction.json",
+      "NE": 6.685364920706126,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05075712866162454,
+      "final_dist": 6.685364920706126,
+      "final_angle_diff": 0.18312770726352867
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_5/instruction_pro.json",
+      "NE": 5.982428427549712,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03306654835077795,
+      "final_dist": 5.982428427549712,
+      "final_angle_diff": 0.260460465092633
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_6/instruction.json",
+      "NE": 2.3081758597598934,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.188048376066861,
+      "final_dist": 2.3081758597598934,
+      "final_angle_diff": 1.3885073011640632
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_6/instruction_pro.json",
+      "NE": 6.318879746369535,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.05174225430255591,
+      "final_dist": 6.318879746369535,
+      "final_angle_diff": 0.09978346253801362
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_7/instruction.json",
+      "NE": 4.8865343186206776,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.22697030673899926,
+      "final_dist": 4.8865343186206776,
+      "final_angle_diff": 0.15836885869335138
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_7/instruction_pro.json",
+      "NE": 4.493712454915329,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.271729005867831,
+      "final_dist": 4.493712454915329,
+      "final_angle_diff": 1.4561049829166444
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_8/instruction.json",
+      "NE": 4.544800441906455,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07803650094369698,
+      "final_dist": 4.544800441906455,
+      "final_angle_diff": 2.7043054282188512
+    },
+    {
+      "episode_key": "hm3d_16/hWDDQnSDMXb/traj_8/instruction_pro.json",
+      "NE": 3.7226325164786984,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14421631703703025,
+      "final_dist": 3.7226325164786984,
+      "final_angle_diff": 0.25039435308934355
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_-1/instruction.json",
+      "NE": 5.361843011644362,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.48709866975321287,
+      "final_dist": 5.361843011644362,
+      "final_angle_diff": 1.0670090141822266
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_-1/instruction_pro.json",
+      "NE": 1.6933147042011647,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.6010287321237596,
+      "final_dist": 1.6933147042011647,
+      "final_angle_diff": 1.3851501360247616
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_-2/instruction.json",
+      "NE": 13.606171221771216,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.19806619701942907,
+      "final_dist": 13.606171221771216,
+      "final_angle_diff": 1.8294734089326212
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_-2/instruction_pro.json",
+      "NE": 12.140480728405764,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.24998470866077693,
+      "final_dist": 12.140480728405764,
+      "final_angle_diff": 2.197816361115467
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_1/instruction.json",
+      "NE": 19.854511875852413,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.039805462218541775,
+      "final_dist": 19.854511875852413,
+      "final_angle_diff": 1.6678890554629366
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_1/instruction_pro.json",
+      "NE": 10.746457749632532,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2385654792435615,
+      "final_dist": 10.746457749632532,
+      "final_angle_diff": 0.14036550384721913
+    },
+    {
+      "episode_key": "hm3d_16/aosjAwX5Lnq/traj_2/instruction_pro.json",
+      "NE": 13.000571152961482,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.13752900065831425,
+      "final_dist": 13.000571152961482,
+      "final_angle_diff": 1.6199012844053877
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_-1/instruction.json",
+      "NE": 4.675280195181643,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4647319454068365,
+      "final_dist": 4.675280195181643,
+      "final_angle_diff": 0.7029851211242484
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_-1/instruction_pro.json",
+      "NE": 3.93328935183242,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4743822982454797,
+      "final_dist": 3.93328935183242,
+      "final_angle_diff": 1.551092377952131
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_-2/instruction.json",
+      "NE": 6.745137947488768,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16583780527722014,
+      "final_dist": 6.745137947488768,
+      "final_angle_diff": 1.1422004854082997
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_-2/instruction_pro.json",
+      "NE": 9.06782274312245,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11859165814647073,
+      "final_dist": 9.06782274312245,
+      "final_angle_diff": 1.8420192180182493
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_1/instruction.json",
+      "NE": 10.641163062236501,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06254581712331017,
+      "final_dist": 10.641163062236501,
+      "final_angle_diff": 1.5661939459826169
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_1/instruction_pro.json",
+      "NE": 9.965419081791678,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0628087133627067,
+      "final_dist": 9.965419081791678,
+      "final_angle_diff": 0.404768437058959
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_2/instruction.json",
+      "NE": 9.308665641176388,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12342235774387895,
+      "final_dist": 9.308665641176388,
+      "final_angle_diff": 2.279693819567275
+    },
+    {
+      "episode_key": "hm3d_16/5Poh4Qz68hd/traj_2/instruction_pro.json",
+      "NE": 9.910464585883823,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.06346693395196866,
+      "final_dist": 9.910464585883823,
+      "final_angle_diff": 1.9936182120094228
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_-1/instruction.json",
+      "NE": 9.048652510166104,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1187039358075383,
+      "final_dist": 9.048652510166104,
+      "final_angle_diff": 0.9200852662676842
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_-1/instruction_pro.json",
+      "NE": 7.501798303732976,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.130768251301557,
+      "final_dist": 7.501798303732976,
+      "final_angle_diff": 2.729718433818004
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_-2/instruction.json",
+      "NE": 4.963781113901516,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.49751483786278833,
+      "final_dist": 4.963781113901516,
+      "final_angle_diff": 0.38840994389080885
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_-2/instruction_pro.json",
+      "NE": 9.593594626809363,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2599305635567646,
+      "final_dist": 9.593594626809363,
+      "final_angle_diff": 2.0344767989004944
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_1/instruction.json",
+      "NE": 4.467817600680332,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3540353709737603,
+      "final_dist": 4.467817600680332,
+      "final_angle_diff": 0.17903946958744887
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_1/instruction_pro.json",
+      "NE": 4.9003548785598054,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.31524153745521794,
+      "final_dist": 4.9003548785598054,
+      "final_angle_diff": 0.02024112152177393
+    },
+    {
+      "episode_key": "hm3d_16/EU6QPFpqdoU/traj_2/instruction_pro.json",
+      "NE": 8.714712816354535,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1998288181318087,
+      "final_dist": 8.714712816354535,
+      "final_angle_diff": 1.3187631871639
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_-1/instruction.json",
+      "NE": 5.062961611511534,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09996461019167648,
+      "final_dist": 5.062961611511534,
+      "final_angle_diff": 0.03765402814880314
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_-1/instruction_pro.json",
+      "NE": 7.157124631895756,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09495061968811301,
+      "final_dist": 7.157124631895756,
+      "final_angle_diff": 1.508276022090007
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_-2/instruction_pro.json",
+      "NE": 9.15875092694081,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09596825230829628,
+      "final_dist": 9.15875092694081,
+      "final_angle_diff": 1.5730282931109654
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_1/instruction.json",
+      "NE": 11.822503420894606,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12369571345347578,
+      "final_dist": 11.822503420894606,
+      "final_angle_diff": 2.2802268629431772
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_1/instruction_pro.json",
+      "NE": 3.88917113079797,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12350773295771675,
+      "final_dist": 3.88917113079797,
+      "final_angle_diff": 1.5442889111145117
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_2/instruction.json",
+      "NE": 5.625913563691836,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14440667779923955,
+      "final_dist": 5.625913563691836,
+      "final_angle_diff": 1.5759177181439827
+    },
+    {
+      "episode_key": "hm3d_16/9K1WbyTZ456/traj_2/instruction_pro.json",
+      "NE": 5.4249082823495804,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14367693327599668,
+      "final_dist": 5.4249082823495804,
+      "final_angle_diff": 3.1029125369280313
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_-1/instruction.json",
+      "NE": 15.309821212714827,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.059576630146015455,
+      "final_dist": 15.309821212714827,
+      "final_angle_diff": 2.1056912490150124
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_-2/instruction.json",
+      "NE": 6.905721474663189,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1213767469714921,
+      "final_dist": 6.905721474663189,
+      "final_angle_diff": 2.927860080049931
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_-2/instruction_pro.json",
+      "NE": 13.47465565915156,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.19357124360531952,
+      "final_dist": 13.47465565915156,
+      "final_angle_diff": 0.7487272716864226
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_1/instruction.json",
+      "NE": 9.785770105129862,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11902152692729524,
+      "final_dist": 9.785770105129862,
+      "final_angle_diff": 1.9070428002139574
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_1/instruction_pro.json",
+      "NE": 5.596468251536349,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.23380915149700948,
+      "final_dist": 5.596468251536349,
+      "final_angle_diff": 0.6007109322865767
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_2/instruction.json",
+      "NE": 11.76549277441783,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08975810177609463,
+      "final_dist": 11.76549277441783,
+      "final_angle_diff": 1.4030747258292413
+    },
+    {
+      "episode_key": "hm3d_16/Gg8W275oKZE/traj_2/instruction_pro.json",
+      "NE": 4.576923702283405,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12395888054620574,
+      "final_dist": 4.576923702283405,
+      "final_angle_diff": 1.6233434409778296
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_-1/instruction.json",
+      "NE": 7.422076028452256,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.21288519979577114,
+      "final_dist": 7.422076028452256,
+      "final_angle_diff": 2.3163449004768113
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_-1/instruction_pro.json",
+      "NE": 9.764144971836368,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.21403465179947737,
+      "final_dist": 9.764144971836368,
+      "final_angle_diff": 2.527470793695705
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_-3/instruction.json",
+      "NE": 4.878463705317416,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4803980447710684,
+      "final_dist": 4.878463705317416,
+      "final_angle_diff": 0.23845913310738598
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_-3/instruction_pro.json",
+      "NE": 5.8540031270008175,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.46463782389125197,
+      "final_dist": 5.8540031270008175,
+      "final_angle_diff": 0.6336107908925703
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_1/instruction.json",
+      "NE": 14.949840748793507,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09865464280460078,
+      "final_dist": 14.949840748793507,
+      "final_angle_diff": 2.41301912512281
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_1/instruction_pro.json",
+      "NE": 5.520252415581512,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3111020156935784,
+      "final_dist": 5.520252415581512,
+      "final_angle_diff": 0.6861326872231794
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_2/instruction.json",
+      "NE": 4.236503051512282,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1716940637286169,
+      "final_dist": 4.236503051512282,
+      "final_angle_diff": 0.1313556220734009
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_3/instruction.json",
+      "NE": 7.694395403465452,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.13428885608459323,
+      "final_dist": 7.694395403465452,
+      "final_angle_diff": 0.27284209652585245
+    },
+    {
+      "episode_key": "hm3d_16/1K7P6ZQS4VM/traj_3/instruction_pro.json",
+      "NE": 20.807810330124116,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09645446757120194,
+      "final_dist": 20.807810330124116,
+      "final_angle_diff": 0.9091534901273226
+    },
+    {
+      "episode_key": "hm3d_16/33ypawbKCQf/traj_-1/instruction.json",
+      "NE": 8.495273431740442,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.4095188634467154,
+      "final_dist": 8.495273431740442,
+      "final_angle_diff": 1.6934540914055558
+    },
+    {
+      "episode_key": "hm3d_16/33ypawbKCQf/traj_-1/instruction_pro.json",
+      "NE": 3.103355632822064,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.6812364821126023,
+      "final_dist": 3.103355632822064,
+      "final_angle_diff": 0.36600016717082795
+    },
+    {
+      "episode_key": "hm3d_16/33ypawbKCQf/traj_1/instruction.json",
+      "NE": 20.18395112043263,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.14008024261775492,
+      "final_dist": 20.18395112043263,
+      "final_angle_diff": 1.0356618943408107
+    },
+    {
+      "episode_key": "hm3d_16/33ypawbKCQf/traj_1/instruction_pro.json",
+      "NE": 30.74273228364185,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03390300295224428,
+      "final_dist": 30.74273228364185,
+      "final_angle_diff": 0.865487276087258
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_-1/instruction.json",
+      "NE": 8.660046196255744,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.08103443409641246,
+      "final_dist": 8.660046196255744,
+      "final_angle_diff": 2.527741917544378
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_-1/instruction_pro.json",
+      "NE": 7.872437518813428,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12755257207773368,
+      "final_dist": 7.872437518813428,
+      "final_angle_diff": 2.589782252189462
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_-2/instruction_pro.json",
+      "NE": 4.2241733543087046,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.17627369994322714,
+      "final_dist": 4.2241733543087046,
+      "final_angle_diff": 0.09448992953352864
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_-3/instruction.json",
+      "NE": 6.512985189392025,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2615335761303995,
+      "final_dist": 6.512985189392025,
+      "final_angle_diff": 0.07053913890482955
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_-3/instruction_pro.json",
+      "NE": 9.830579450532847,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07548425321339476,
+      "final_dist": 9.830579450532847,
+      "final_angle_diff": 1.7936410326701773
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_1/instruction.json",
+      "NE": 3.484056992294472,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.29583056687060716,
+      "final_dist": 3.484056992294472,
+      "final_angle_diff": 1.5235761467488995
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_1/instruction_pro.json",
+      "NE": 2.788917810841949,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3583354730207174,
+      "final_dist": 2.788917810841949,
+      "final_angle_diff": 0.062160440035463616
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_2/instruction_pro.json",
+      "NE": 5.426007240331597,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.1496717355226015,
+      "final_dist": 5.426007240331597,
+      "final_angle_diff": 0.960534431509608
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_3/instruction.json",
+      "NE": 3.016346400000511,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.5638073500891729,
+      "final_dist": 3.016346400000511,
+      "final_angle_diff": 0.009128409355430689
+    },
+    {
+      "episode_key": "hm3d_16/1S7LAXRdDqK/traj_3/instruction_pro.json",
+      "NE": 15.813999296786655,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07700527493411412,
+      "final_dist": 15.813999296786655,
+      "final_angle_diff": 0.3173165854230622
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_-1/instruction.json",
+      "NE": 3.8246631024429583,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.12161535556317055,
+      "final_dist": 3.8246631024429583,
+      "final_angle_diff": 1.4567021862751768
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_-1/instruction_pro.json",
+      "NE": 9.580512786860506,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03200365120296433,
+      "final_dist": 9.580512786860506,
+      "final_angle_diff": 3.0009027634600614
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_-2/instruction.json",
+      "NE": 3.001903858298911,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.19732029363439088,
+      "final_dist": 3.001903858298911,
+      "final_angle_diff": 0.7413981836663839
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_-2/instruction_pro.json",
+      "NE": 34.278456309518695,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.009214580733533841,
+      "final_dist": 34.278456309518695,
+      "final_angle_diff": 0.5601823409558078
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_1/instruction.json",
+      "NE": 11.20954501092948,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.23182098502602796,
+      "final_dist": 11.20954501092948,
+      "final_angle_diff": 2.2734044123419617
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_1/instruction_pro.json",
+      "NE": 7.265752377295456,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.16731851976022302,
+      "final_dist": 7.265752377295456,
+      "final_angle_diff": 1.1408691901579116
+    },
+    {
+      "episode_key": "hm3d_17/S3YyrKoJ7k6/traj_2/instruction.json",
+      "NE": 8.535334301821242,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.11850652958248384,
+      "final_dist": 8.535334301821242,
+      "final_angle_diff": 3.0636529487159887
+    },
+    {
+      "episode_key": "hm3d_17/tpxKD3awofe/traj_-1/instruction_pro.json",
+      "NE": 6.958464630901844,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.10505446848942625,
+      "final_dist": 6.958464630901844,
+      "final_angle_diff": 2.0739172636905954
+    },
+    {
+      "episode_key": "hm3d_17/tpxKD3awofe/traj_-2/instruction_pro.json",
+      "NE": 3.4700811962728655,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2227547159703228,
+      "final_dist": 3.4700811962728655,
+      "final_angle_diff": 1.759643408620632
+    },
+    {
+      "episode_key": "hm3d_17/tpxKD3awofe/traj_1/instruction.json",
+      "NE": 0.7322888157921443,
+      "SR": 1,
+      "OSR": 1,
+      "nDTW": 0.08357959935648394,
+      "final_dist": 0.7322888157921443,
+      "final_angle_diff": 2.539952191995569
+    },
+    {
+      "episode_key": "hm3d_17/tpxKD3awofe/traj_1/instruction_pro.json",
+      "NE": 4.695925474088673,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.013619495529831152,
+      "final_dist": 4.695925474088673,
+      "final_angle_diff": 2.294998789742862
+    },
+    {
+      "episode_key": "hm3d_17/tpxKD3awofe/traj_2/instruction.json",
+      "NE": 5.998361784140813,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0707828791573383,
+      "final_dist": 5.998361784140813,
+      "final_angle_diff": 1.4072145095416237
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_-1/instruction.json",
+      "NE": 5.295201375619158,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3618887930812713,
+      "final_dist": 5.295201375619158,
+      "final_angle_diff": 2.101499760920616
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_-1/instruction_pro.json",
+      "NE": 6.43357056719817,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3307220178408717,
+      "final_dist": 6.43357056719817,
+      "final_angle_diff": 2.551154885121529
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_-2/instruction.json",
+      "NE": 15.140062441025247,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.0337998182669261,
+      "final_dist": 15.140062441025247,
+      "final_angle_diff": 1.1666587329543834
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_-2/instruction_pro.json",
+      "NE": 3.0337226270866084,
+      "SR": 0,
+      "OSR": 1,
+      "nDTW": 0.5546326546778376,
+      "final_dist": 3.0337226270866084,
+      "final_angle_diff": 0.13472718749028856
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_1/instruction.json",
+      "NE": 10.335852233012528,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.010632817601481768,
+      "final_dist": 10.335852233012528,
+      "final_angle_diff": 2.857207592473711
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_1/instruction_pro.json",
+      "NE": 8.633720290720474,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.09335561133870954,
+      "final_dist": 8.633720290720474,
+      "final_angle_diff": 0.05332231665634102
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_2/instruction.json",
+      "NE": 13.893395414674334,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.07360469428940059,
+      "final_dist": 13.893395414674334,
+      "final_angle_diff": 2.551603151852271
+    },
+    {
+      "episode_key": "hm3d_17/w8GiikYuFRk/traj_2/instruction_pro.json",
+      "NE": 3.2894873480038083,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.48131193385698123,
+      "final_dist": 3.2894873480038083,
+      "final_angle_diff": 0.2336337510906592
+    },
+    {
+      "episode_key": "hm3d_17/oQPVc6vwgaq/traj_-1/instruction.json",
+      "NE": 9.781773672223828,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.2893095370787245,
+      "final_dist": 9.781773672223828,
+      "final_angle_diff": 0.6206617619925261
+    },
+    {
+      "episode_key": "hm3d_17/oQPVc6vwgaq/traj_-1/instruction_pro.json",
+      "NE": 4.582524643289562,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.583567463660949,
+      "final_dist": 4.582524643289562,
+      "final_angle_diff": 0.5439138440747868
+    },
+    {
+      "episode_key": "hm3d_17/oQPVc6vwgaq/traj_1/instruction.json",
+      "NE": 7.857251079187398,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.32487328027029555,
+      "final_dist": 7.857251079187398,
+      "final_angle_diff": 0.5335758072656456
+    },
+    {
+      "episode_key": "hm3d_17/oQPVc6vwgaq/traj_1/instruction_pro.json",
+      "NE": 28.593057500139977,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.03606660673900984,
+      "final_dist": 28.593057500139977,
+      "final_angle_diff": 0.9643999828627787
+    },
+    {
+      "episode_key": "hm3d_17/pYGGNqSbHp1/traj_-1/instruction.json",
+      "NE": 6.151315615151365,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.3172045857811648,
+      "final_dist": 6.151315615151365,
+      "final_angle_diff": 1.6904418862033679
+    },
+    {
+      "episode_key": "hm3d_17/pYGGNqSbHp1/traj_-1/instruction_pro.json",
+      "NE": 7.400715097720213,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.422802064997255,
+      "final_dist": 7.400715097720213,
+      "final_angle_diff": 3.0718615236354863
+    },
+    {
+      "episode_key": "hm3d_17/pYGGNqSbHp1/traj_-2/instruction_pro.json",
+      "NE": 7.144016123991244,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.32051127364312026,
+      "final_dist": 7.144016123991244,
+      "final_angle_diff": 1.4242356659665436
+    },
+    {
+      "episode_key": "hm3d_17/pYGGNqSbHp1/traj_1/instruction.json",
+      "NE": 18.59710350518462,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.00896383149593126,
+      "final_dist": 18.59710350518462,
+      "final_angle_diff": 0.5787820667736909
+    },
+    {
+      "episode_key": "hm3d_17/pYGGNqSbHp1/traj_2/instruction_pro.json",
+      "NE": 14.016420571321866,
+      "SR": 0,
+      "OSR": 0,
+      "nDTW": 0.17161241538717714,
+      "final_dist": 14.016420571321866,
+      "final_angle_diff": 2.553290457173995
+    }
+  ],
+  "overall_metrics": {
+    "average_NE": 7.376282589987984,
+    "success_rate": 0.04533333333333334,
+    "online_success_rate": 0.11733333333333333,
+    "average_nDTW": 0.16221144892663658,
+    "total_episodes": 375,
+    "valid_episodes": 375
+  }
+}
